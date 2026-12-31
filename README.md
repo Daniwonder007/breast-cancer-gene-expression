@@ -21,7 +21,7 @@ This is a reanalysis for learning, not a new discovery.
 
 416 probes differ between tumour and normal tissue (FDR < 0.05, |log2FC| > 1).
 
-![Volcano plot](results/volcano.png)
+![Volcano plot](volcano.png)
 
 ## Run it
 
